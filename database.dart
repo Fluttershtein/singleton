@@ -11,4 +11,4 @@ class Database {
   void connect() {
     print("Database connected!");
   }
-}!
+}
